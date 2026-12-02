@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #faf7f2;
+  color: #40352e;
+  line-height: 1.8;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  background-color: #4b362b;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+h2 {
+  color: #705747;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+}
+
+.card {
+  flex: 1;
+  background-color: #eee5d9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+a {
+  color: #604536;
+  font-weight: bold;
+}
+
+img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #9b8a7d;
+  border-radius: 5px;
+  font: inherit;
+}
+
+button {
+  background-color: #705747;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover {
+  background-color: #4b362b;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #bc8b42;
+  outline-offset: 3px;
+}
+
+#motivasyonSozu {
+  font-style: italic;
+  padding: 15px;
+  border-left: 4px solid #705747;
+}
+
+#formSonuc {
+  font-weight: bold;
+}
+
+.hata {
+  color: #b91c1c;
+}
+
+.basarili {
+  color: #166534;
+}
+
+/* Karanlik mod tasarimi */
+body.dark-mode {
+  background-color: #181818;
+  color: #f5f5f5;
+}
+
+.dark-mode header,
+.dark-mode footer {
+  background-color: #292929;
+}
+
+.dark-mode section {
+  background-color: #252525;
+}
+
+.dark-mode .card {
+  background-color: #383838;
+}
+
+.dark-mode h2,
+.dark-mode a {
+  color: #e8c9a8;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #383838;
+  color: white;
+}
+
+.dark-mode .hata {
+  color: #fca5a5;
+}
+
+.dark-mode .basarili {
+  color: #86efac;
+}
+
+footer {
+  background-color: #705747;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Mobil ekran uyumlulugu */
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
